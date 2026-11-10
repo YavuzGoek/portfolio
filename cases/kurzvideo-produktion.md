@@ -35,3 +35,9 @@ Automatische Transkription und Schnittplanung benötigen Qualitätskontrolle. Te
 Die Engine-Prüfung bezieht sich auf einen konkreten lokalen Test; sie belegt keine allgemeine Hardwarekompatibilität oder bitgenaue Reproduzierbarkeit jedes Endrenders. Aus der Produktion allein sind keine Reichweiten-, Umsatz- oder allgemeinen Einsparungswerte belegt.
 
 Die Darstellung beruht auf intern dokumentierten Produktions- und Testnachweisen. Originalmedien, interne Pfade und Quellcode bleiben vertraulich.
+
+## Technische Fehlerbehebung im Serienbetrieb
+
+In einem späteren Serienlauf blieb der Render an einem zusätzlichen Videoeinschub reproduzierbar stehen. Der Einschub wurde vor der finalen Komposition in die Kameraspur übernommen, worauf der Render durchlief. Bei einem weiteren Befund wich der exportierte Ton in Dauer und Pegel von der geprüften Mischung ab. Die Mischung wurde getrennt übernommen und der Export anschließend auf Dauer, Bildzahl und Audio geprüft.
+
+Ich gab Rückmeldung zu Schnitt und Darstellung und legte die Abnahmekriterien mit fest. Die technische Umsetzung erfolgte mit Claude Code. Die Erfahrungen führten zu einer festen Vorprüfung von Schnittkanten, Doppelanfängen und Layout sowie einer Nachprüfung des Exports.

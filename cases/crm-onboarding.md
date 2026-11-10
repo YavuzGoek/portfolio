@@ -34,3 +34,9 @@ Die beschriebenen CRM-, Kommunikations-, Onboarding- und Dateiabläufe wurden um
 Korrekte Feldzuordnung und der Umgang mit unvollständigen Daten sind entscheidend. Für diese Beschreibung liegen keine unabhängigen quantitativen Vorher-/Nachher-Messungen oder umfassenden Regressionstests vor. Deshalb werden keine pauschale Fehlerfreiheit, Zeitersparnis oder Umsatzwirkung behauptet.
 
 Kundenidentitäten, Kontakte, Zugangsdaten, Originaldateien und produktive Workflow-Exporte bleiben vertraulich.
+
+## Zwei konkrete Datenflüsse
+
+**Kauf und CRM:** Ein Kaufereignis wird per Webhook übergeben. Im CRM wird der Kontakt verarbeitet und ein produktspezifischer Tag gesetzt. Der Folgepfad löst die passende Kommunikation oder Einladung aus und kann das Team benachrichtigen.
+
+**Formular und Dateien:** In einem separaten Kundenprozess fordert ein Tally-Formular Bilder und Videos an. Make ordnet die Uploads einem Google-Drive-Ordner zu und trennt Bilder und Videos. Nach der vollständigen Übergabe kann der nächste Betreuungsschritt folgen.

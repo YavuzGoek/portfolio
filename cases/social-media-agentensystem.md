@@ -23,3 +23,9 @@ Drei spezialisierte Workflows wurden aufgebaut, getestet und werden eingesetzt. 
 Die bestehenden Abläufe funktionieren mit nutzergesteuerten Chat-/Datei-Übergaben und menschlichen Freigaben. Eine vollständig automatische Verbindung aller Schritte ist ein separater Ausbau und keine Voraussetzung für den Einsatz dieser Workflows. Historische Analysen sind von der Auswertung neuer Kampagnen zu unterscheiden.
 
 Keine kausale Reichweitensteigerung, Umsatzwirkung oder allgemeine Zeitersparnis wird behauptet. Markenidentitäten, operative Tracker und Accountdaten bleiben vertraulich.
+
+## Von der Produktion bis zur Auswertung
+
+Ein gemeinsames Content-Register verbindet Themenplanung, Produktion und Übergabe an das Publishing. Eigene Rollen bearbeiten Skript, Schnitt, Cover, plattformbezogene Texte und Planung. Der operative Tracker ist eine native Google-Tabelle. Für die Cutter-Übergabe wurden der Schreibplan und das Rücklesen in einer echten Finalisierung geprüft. Die Veröffentlichung wird separat freigegeben.
+
+Die Auswertung verwendet tatsächliche Plattformdaten. Eine Beobachtung bleibt als solche erkennbar, bis sie als Hypothese oder durch einen Vergleich weiter geprüft wurde. Die Textfassung kann je Plattform angepasst werden, wenn sich Zielgruppe oder Kontext unterscheiden.

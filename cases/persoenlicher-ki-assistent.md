@@ -39,3 +39,9 @@ Eine zentrale Erkenntnis: Verlässliche KI-Arbeit benötigt neben dem Modell kla
 AI Implementation, Systemintegration, API-Anbindung, sprachbasierte Interaktion, Prozessautomatisierung, KI-gestützte Softwareentwicklung sowie Test- und Qualitätsmanagement.
 
 Interne Projektnamen, Kontodaten, private Inhalte, Sicherheitsdetails und Quellcode bleiben außerhalb dieser Fallbeschreibung.
+
+## Alltagsprüfung und Weiterentwicklung
+
+In einem dokumentierten Alltagsdurchlauf wurden das Speichern und Wiederfinden von Wissen sowie Anhalten, Fortsetzen und Wiederaufnahme von Aufträgen geprüft. Ich gab die Aufgaben vor, prüfte die Bedienung und meldete Abweichungen. So wurden ein doppelter Board-Eintrag und eine falsch zugeordnete Notiz sichtbar und als konkrete Nacharbeiten erfasst.
+
+Ein weiterer Entwicklungsschritt stärkte die Unterscheidung zwischen menschlicher Freigabe und automatisch erzeugten Statusmeldungen. Die Korrektur wurde eingespielt und mit gezielten Prüfungen und Regressionstests geprüft. Die Alltagsabnahme, die technische Prüfung und später vorbereitete Änderungen werden getrennt dokumentiert.
