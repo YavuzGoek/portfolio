@@ -11,3 +11,9 @@
 **Tests, Fehler und Ergebnis.** Das zunächst verwendete Datumsfeld lieferte einen Formatfehler. Der Ablauf verwendet deshalb das im tatsächlichen Input vorhandene ISO-Datum. Eine vorgelagerte Tabellenabfrage veränderte außerdem die Datenstruktur. Die Korrektur erhält die ursprünglichen Nachrichtenfelder. Im dokumentierten manuellen Durchlauf liefen zehn Items durch die Schritte und die Registerzeilen wurden ergänzt.
 
 **Grenzen und Ausbau.** Der manuelle Test belegt den Ablauf im Übungsumfang. Eine separate Zustellprüfung, ein produktiver Zeitplan und ein vollständiger Schutz gegen Doppelversand sind offene Prüfungen. Ein nächster Test sollte denselben Eingang zweimal auslösen und die Ergebnisse pro Nachricht vergleichen.
+
+## Ergänzender Ausführungsnachweis · 20.11.2026
+
+![Ausgeführte E-Mail-Protokollierung mit Zusammenfassung und Registerpflege](../assets/workflows/email-protokollierung.png)
+
+Ein weiterer Screenshot zeigt vier Items entlang der grünen Verarbeitungskette: Nachrichtenabruf, Feldzuordnung, KI-Verarbeitung, Tabellenaktion, Gmail-Versandaktion und Aktualisierung des Lesestatus. Dieser Lauf ergänzt den früher dokumentierten manuellen Test mit zehn Nachrichten. Er belegt keine unabhängige Empfänger-Zustellkontrolle oder dauerhafte Zuverlässigkeit des Zeitplans.

@@ -11,3 +11,9 @@
 **Tests, Fehlerbehandlung und Ergebnis.** Eine Support-Testnachricht wurde korrekt zugeordnet. Im Workflow wurde die Entwurfsaktion gemeldet. Eine unabhängige Kontrolle der Ablage im Entwurfsordner liegt für diesen Lauf nicht vor. Detaillierte Fehlerbehebungsprotokolle fehlen. Der Entwurf ist als Übergabepunkt für die Prüfung durch einen Menschen vorgesehen.
 
 **Grenzen und Ausbau.** Automatischer Versand und die Übergabe an weitere Fachagenten sind im dokumentierten Ablauf nicht belegt. Als Erweiterung würde ich mehrdeutige Nachrichten, fehlende Vorlagen und den tatsächlichen Entwurf im Testpostfach getrennt prüfen.
+
+## Sichtbarer Workflow-Nachweis · 20.11.2026
+
+![Postfach-Agent mit Vorlagenwerkzeug, Entwurfswerkzeug und Routing](../assets/workflows/postfach-agent.png)
+
+Der Screenshot einer erweiterten Übungsvariante zeigt einen ausgeführten Agentenpfad bis zu einer Gmail-Aktion und dem Switch. Vorlagen- und Entwurfswerkzeug sind eingebunden. Die drei nachgelagerten Versandzweige sind grau. Das Bild bestätigt weder einen unabhängig kontrollierten gespeicherten Entwurf noch die Ausführung aller Versandzweige. Die vollständige Übungsfunktion ist weiterhin durch meine Bestätigung nach der Fehlerbehebung belegt.

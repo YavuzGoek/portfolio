@@ -23,3 +23,9 @@ n8n verbindet Gmail, OpenAI Responses API, Google Drive und Google Sheets. JavaS
 **Tests, Fehler und Ergebnis.** Mehrere PDFs erzeugten anfangs mehrere Registerzeilen. Die Korrektur trennt den Upload je Datei von der Erfassung je Bewerbung. Leere Felder wurden durch dynamische Übergabe des Nachrichtentexts und typbasiertes Auslesen der Modellantwort adressiert. Dokumentiert sind extrahierte Felder, Ordneranlage, mehrere PDF-Uploads und Registereinträge. Eine Bestätigung ist aus einem Testlauf dokumentiert.
 
 **Grenzen und Ausbau.** Ein vollständiges gemeinsames Laufprotokoll für alle Felder und Stückzahlen liegt für diese Fassung nicht vor. Für einen erweiterten Test wären Wiederholungen, fehlende Felder und Teilfehler getrennt zu prüfen. Der Ablauf trifft keine Einstellungsentscheidung.
+
+## Sichtbarer Workflow-Nachweis · 20.11.2026
+
+![n8n-Bewerbungseingang mit getrennten Datei- und Registerzweigen](../assets/workflows/bewerbungseingang.png)
+
+Grün sichtbar sind Extraktion, Feldzuordnung, Ordneranlage, Registereintrag und die Gmail-Aktion mit einem Item. Der obere JavaScript-/Upload-Zweig ist in diesem Screenshot grau und damit nicht als ausgeführt belegt. Die frühere Bestätigung der vollständig getesteten Weiterbildungsübung bleibt bestehen; das Bild allein belegt keinen vollständigen Mehrfach-PDF-Lauf.
